@@ -1,0 +1,30 @@
+MSSV: 2071020210
+H: 54
+K: 5
+
+===== KET QUA =====
+M01 32.5 38.7% Binh thuong
+M02 41.0 48.8% Binh thuong
+M03 9.5 11.3% It dung
+M04 60.0 71.4% Can bao tri
+M05 40.0 47.6% Binh thuong
+LOI
+M07 10.0 11.9% Can bao tri
+LOI
+M09 12.5 14.9% Binh thuong
+M10 39.9 47.5% Binh thuong
+LOI
+M12 0.0 0.0% It dung
+
+===== THONG KE =====
+So dong hop le: 9
+So dong loi: 3
+Tong gio su dung: 245.40
+Trung binh gio: 27.27
+Tong so lan loi: 22.00
+May dung nhieu nhat: M04
+May dung it nhat: M12
+So may can bao tri: 2
+So may tai cao: 0
+So may it dung: 2
+So may binh thuong: 5
